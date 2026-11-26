@@ -3,25 +3,30 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Taruma4D - Oasis Group | Game online terpercaya</title>
+	<title>Taruma4D - Informasi, Panduan dan Layanan</title>
+
 
 	<link rel="canonical" href="https://taruma4djaya.netlify.app/" />
-
-	<meta name="description" content="Bergabung dengan Taruma4D, situs resmi game online terpercaya dari OasisGroup & Oasis Group. Nikmati bonus besar & cashback !" />
+	<meta name="description" content="Kenali Taruma4D melalui informasi layanan, panduan pendaftaran, informasi Oasis Group, dan fitur platform dalam tampilan yang responsif.">
+	
 	<meta name="keywords" content="Taruma4D, Oasisgroup, situs terpercaya, game online Indonesia, daftar oasistogel, platform fair play" />
 	<meta name="robots" content="index, follow" />
 	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 	<meta name="referrer" content="no-referrer-when-downgrade" />
 
-	<meta property="og:title" content="Taruma4D - situs Resmi dengan Bonus Terbesar" />
-	<meta property="og:description" content="Mainkan game online di Taruma4D. UI modern, fair play, dan promo menarik setiap hari!" />
-	<meta property="og:url" content="https://Taruma4Djaya.netlify.app" />
-	<meta property="og:image" content="https://Taruma4Djaya.netlify.app/taruma4d.png" />
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="id_ID">
+	<meta property="og:site_name" content="Taruma4D">
+	
+	<meta property="og:title" content="Taruma4D - Informasi dan Panduan">
+	<meta property="og:description" content="Informasi layanan dan panduan Taruma4D.">
+	<meta property="og:url" content="https://taruma4djaya.netlify.app/">
+	<meta property="og:image" content="https://taruma4djaya.netlify.app/taruma4d.png">
 
 	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="Taruma4D - Situs Game Online Resmi dengan Bonus Terbesar">
-	<meta name="twitter:description" content="Taruma4D memberikan pengalaman hiburan dengan sistem modern dan fitur terbaik. Nikmati berbagai kemudahan dari platform terpercaya kami.">
-	<meta name="twitter:image" content="https://Taruma4Djaya.netlify.app/taruma4d.png">
+	<meta name="twitter:title" content="Taruma4D - Informasi dan Panduan">
+	<meta name="twitter:description" content="Informasi layanan dan panduan Taruma4D.">
+	<meta name="twitter:image" content="https://taruma4djaya.netlify.app/taruma4d.png">
 
 	<meta name="google-site-verification" content="xSCB9DWFLMe2CHraZQ2aMMaqcVaSKtxF39-RO_7HsTw" />
 
@@ -33,7 +38,7 @@
 		"@type": "Organization",
 		"name": "Taruma4D",
 		"url": "https://taruma4djaya.netlify.app/",
-		"logo": "https://taruma4djaya.netlify.app//favicon.ico",
+		"logo": "https://taruma4djaya.netlify.app/favicon.ico",
 		"description": "Platform game online terpercaya dari OasisGroup",
 		"contactPoint": {
 					"@type": "ContactPoint",
@@ -89,25 +94,38 @@
 	<link rel="icon" href="favicon.ico" type="image/png"/>
 
 	<style>
-/* RESET DASAR */
+
+/* =====================================
+   RESET DASAR
+===================================== */
+
 * {
     box-sizing: border-box;
 }
 
 html {
     width: 100%;
-    overflow-x: hidden;
+    max-width: 100%;
+    overflow-x: clip;
 }
 
 body {
     margin: 0;
     padding: 0;
     width: 100%;
-    font-family: 'Inter', sans-serif;
-    overflow-x: hidden;
+    max-width: 100%;
+    font-family: 'Inter', Arial, sans-serif;
+    overflow-x: clip;
 }
 
-/* NAVIGATION */
+img {
+    max-width: 100%;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
 nav {
     margin-top: 8px;
     padding-left: 10px;
@@ -122,12 +140,16 @@ nav {
 }
 
 .logo img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-/* INFO */
+/* =====================================
+   INFO CONTAINER
+===================================== */
+
 .info-container {
     display: flex;
     width: 100%;
@@ -150,7 +172,10 @@ nav {
     text-decoration: none;
 }
 
-/* CONTAINER UTAMA */
+/* =====================================
+   MAIN CONTAINER
+===================================== */
+
 .container {
     width: 100%;
     max-width: 1200px;
@@ -161,10 +186,20 @@ nav {
 .content-container {
     display: grid;
     width: 100%;
+    min-width: 0;
     place-items: center;
 }
 
-/* GAMBAR UTAMA */
+.content-container h1 {
+    text-align: center;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+}
+
+/* =====================================
+   IMAGE UTAMA
+===================================== */
+
 .image-container {
     width: 400px;
     height: 400px;
@@ -188,7 +223,10 @@ nav {
     object-fit: contain;
 }
 
-/* TOMBOL CTA */
+/* =====================================
+   CTA BUTTON
+===================================== */
+
 .cta-container {
     margin-top: 30px;
     text-align: center;
@@ -196,6 +234,7 @@ nav {
 
 .cta-container a {
     display: inline-block;
+    max-width: 100%;
     text-decoration: none;
     border: 1px solid #ccc;
     padding: 12px 18px;
@@ -208,9 +247,13 @@ nav {
     );
     font-weight: 800;
     color: #193300;
+    text-align: center;
 }
 
-/* BANNER */
+/* =====================================
+   BANNER
+===================================== */
+
 .banner {
     display: block;
     width: 100%;
@@ -227,9 +270,20 @@ nav {
     object-fit: contain;
 }
 
-/* FEATURE */
+/* =====================================
+   FEATURE CONTENT
+===================================== */
+
+.feature-content {
+    width: 100%;
+    min-width: 0;
+}
+
 .feature-item {
+    width: 100%;
+    min-width: 0;
     margin-top: 30px;
+    overflow-wrap: break-word;
 }
 
 .item-container {
@@ -240,6 +294,8 @@ nav {
 
 .item-container h3 {
     font-size: 18px;
+    line-height: 1.4;
+    overflow-wrap: break-word;
 }
 
 .icon,
@@ -249,11 +305,10 @@ nav {
     flex-shrink: 0;
 }
 
-.feature-item > div:not(.item-container) {
-    overflow-wrap: anywhere;
-}
+/* =====================================
+   SOCIAL MEDIA
+===================================== */
 
-/* SOCIAL MEDIA */
 .social-icon {
     margin-left: 15px;
     display: grid;
@@ -264,12 +319,16 @@ nav {
     height: 50px;
 }
 
-/* CARD OASIS GROUP */
+/* =====================================
+   CARD OASIS GROUP
+===================================== */
+
 #card-container {
     display: grid;
+    width: calc(100% - 30px);
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 12px;
-    margin: 10px 15px;
+    margin: 10px auto;
 }
 
 .anime-card {
@@ -299,7 +358,10 @@ nav {
     overflow-wrap: anywhere;
 }
 
-/* LIVE DRAW */
+/* =====================================
+   LIVE DRAW
+===================================== */
+
 .live-draw {
     font-weight: bold;
 }
@@ -318,13 +380,17 @@ nav {
     0%, 100% {
         opacity: 1;
     }
+
     50% {
         opacity: 0.2;
     }
 }
 
-/* TABLET */
-@media (max-width: 768px) {
+/* =====================================
+   TABLET
+===================================== */
+
+@media screen and (max-width: 768px) {
 
     .container {
         width: 100%;
@@ -337,8 +403,7 @@ nav {
     }
 
     .content-container h1 {
-        font-size: 24px;
-        line-height: 1.4;
+        font-size: 23px;
         padding: 0 5px;
     }
 
@@ -363,7 +428,6 @@ nav {
     #card-container {
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 10px;
-        margin: 10px 5px;
     }
 
     .anime-card img {
@@ -371,8 +435,11 @@ nav {
     }
 }
 
-/* MOBILE KECIL */
-@media (max-width: 480px) {
+/* =====================================
+   MOBILE KECIL
+===================================== */
+
+@media screen and (max-width: 480px) {
 
     .container {
         padding: 0 12px;
@@ -380,6 +447,7 @@ nav {
 
     .content-container h1 {
         font-size: 21px;
+        line-height: 1.4;
     }
 
     .image-container {
@@ -393,6 +461,11 @@ nav {
         width: 100%;
         height: 100%;
         object-fit: contain;
+    }
+
+    .cta-container {
+        width: 100%;
+        text-align: center;
     }
 
     .cta-container a {
@@ -411,21 +484,55 @@ nav {
     #card-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 10px;
-        margin: 10px 5px;
     }
 
     .anime-card img {
-        height: 110px;
+        height: 100px;
     }
 
     .info-container {
         padding: 10px 5px;
+        font-size: 11px;
     }
 
     .banner {
         border-radius: 8px;
     }
+
+    .social-icon img {
+        width: 45px;
+        height: 45px;
+    }
 }
+
+/* =====================================
+   HP SANGAT KECIL
+===================================== */
+
+@media screen and (max-width: 360px) {
+
+    .container {
+        padding: 0 10px;
+    }
+
+    .content-container h1 {
+        font-size: 19px;
+    }
+
+    .item-container h3 {
+        font-size: 14px;
+    }
+
+    .cta-container a {
+        font-size: 13px;
+        padding: 11px;
+    }
+
+    #card-container {
+        gap: 8px;
+    }
+}
+
 	</style>
 </head>
 <body>
@@ -455,7 +562,7 @@ nav {
 
 		<div class="content-container">
 			<div style="width: 100%;">
-				<h1 style="text-align: center;">Taruma4D - dengan engine terbaru yang fair</h1>
+				<h1 style="text-align: center;">Taruma4D - Informasi dan Panduan Platform</h1>				
 			</div>
 			<div class="image-container">
 				<img src="taruma4d.png" fetchpriority="high" loading="eager" alt="taruma4d">
